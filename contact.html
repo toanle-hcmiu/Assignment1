@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Personal Website</title>
+  <link rel="stylesheet" href="css/style.css" />  
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="portfolio.html">Portfolio</a>
+    <a href="blog.html">Blog</a>
+    <a href="about.html">About/Social</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <section>
+    <h2>Contact Me</h2>
+    
+    <div class="contact-info">
+        <h3>Get in Touch</h3>
+        <p class="contact-intro">I'm always excited to connect with fellow developers, researchers, and anyone interested in AI, competitive programming, or technology in general. Feel free to reach out!</p>
+        
+        <div class="contact-details">
+            <div class="contact-item">
+                <span class="contact-icon">📧</span>
+                <div>
+                    <strong>Email:</strong> lcnhton@gmail.com
+                    <br><small>Best way to reach me for professional inquiries</small>
+                </div>
+            </div>
+            <div class="contact-item">
+                <span class="contact-icon">📱</span>
+                <div>
+                    <strong>Phone:</strong> +84 908013961
+                    <br><small>Available for urgent matters</small>
+                </div>
+            </div>
+            <div class="contact-item">
+                <span class="contact-icon">📍</span>
+                <div>
+                    <strong>Location:</strong> Ho Chi Minh City, Vietnam
+                    <br><small>Open to local meetups and collaborations</small>
+                </div>
+            </div>
+            <div class="contact-item">
+                <span class="contact-icon">💻</span>
+                <div>
+                    <strong>GitHub:</strong> <a href="https://github.com/lecatox">github.com/lecatox</a>
+                    <br><small>Check out my code and projects</small>
+                </div>
+            </div>
+            <div class="contact-item">
+                <span class="contact-icon">💼</span>
+                <div>
+                    <strong>LinkedIn:</strong> <a href="https://linkedin.com/in/canh-toan-le">linkedin.com/in/canh-toan-le</a>
+                    <br><small>Professional networking and opportunities</small>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <form action="#" method="post">
+    <!-- Text input for name -->
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Your full name" required /><br><br>
+
+    <!-- Email input -->
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required /><br><br>
+
+    <!-- Password input -->
+    <label for="password">Password:</label>
+    <input type="password" id="password" name="password" /><br><br>
+
+    <!-- Radio buttons -->
+    <p>Gender:</p>
+    <input type="radio" id="male" name="gender" value="Male" />
+    <label for="male">Male</label>
+    <input type="radio" id="female" name="gender" value="Female" />
+    <label for="female">Female</label><br><br>
+
+    <!-- Checkboxes -->
+    <p>Interests:</p>
+    <input type="checkbox" id="news" name="interests" value="Newsletter" />
+    <label for="news">Subscribe to newsletter</label><br>
+    <input type="checkbox" id="updates" name="interests" value="Updates" />
+    <label for="updates">Receive updates about new blog posts</label><br><br>
+
+    <!-- Dropdown select -->
+    <label for="contact-method">How should I contact you back?</label>
+    <select id="contact-method" name="contact_method">
+        <option value="email">Email</option>
+        <option value="phone">Phone</option>
+        <option value="social">Social Media</option>
+    </select><br><br>
+
+    <!-- Number input (for phone number or age, as an example) -->
+    <label for="phone">Phone Number:</label>
+    <input type="tel" id="phone" name="phone" placeholder="123-456-7890" /><br><br>
+
+    <!-- Textarea for message -->
+    <label for="message">Message:</label><br>
+    <textarea id="message" name="message" rows="4" cols="40" placeholder="Your message here..."></textarea><br><br>
+
+    <!-- Submit and reset buttons -->
+    <input type="submit" value="Send Message" />
+    <input type="reset" value="Reset Form" />
+    </form>
+  </section>
+</body>
+</html>
